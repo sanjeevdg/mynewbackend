@@ -1,6 +1,6 @@
 const {Sequelize} = require('sequelize');
 
-const sequelize = new Sequelize('neondb', 'sanjeev.dasgupta', 'O2iAgXxL6dcu', {
+const sequelize = new Sequelize('neondb', 'sanjeev.dasgupta', 'npg_5RTk2dfqFIla', {
     dialect: 'postgres',
     dialectOptions: {
     ssl: {
