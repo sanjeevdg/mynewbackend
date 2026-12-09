@@ -7,6 +7,8 @@ const fs = require("fs");
 
 
 const router = require('./routes/routes.js');
+const figmaRouter = require("./routes/figma.js");
+
 const bodyParser = require("body-parser");
 const app = express();
 
@@ -32,8 +34,9 @@ app.use((_, res, next) => {
     next();
 }); 
 
-
+app.use("/figma", figmaRouter);
 app.use(router);
+
 
 //const server = http.createServer(app);
 //Employer.hasMany(Job);
