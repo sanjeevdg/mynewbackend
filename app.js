@@ -101,6 +101,6 @@ app.get('/', (req, res) => {
   res.send('Hello World!')
 });
 
-app.listen(app.get('port'), function() {
+app.listen(app.get('port'), "0.0.0.0", function() {
     console.log('App is running, server is listening on port ', app.get('port'));
 });
